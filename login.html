@@ -1,30 +1,19 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>login page</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign in | Safari &amp; Sand</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div calass="login">
-       <div class="Welcome"><h1>Login form</h1>
-        <p>Welcome Back! Login to your acount</p>
-    </div> 
-        <form action="" method="">
-            <label for="username">Full Name:</label>
-            <input type="text" name="User_name" placeholder="Enter your Full name"><br>
-           <label for="email">Email:</label>
-            <input type="email" name="User_email" placeholder="example@gmail.com"><br>
-            <label for="password">Password:</label>
-            <input type="password" name="password" placeholder="*****"><br>
-            <input type="checkbox" name="remember">Remember me
-            <br>
-            <div class="button-login">
-            <input type="reset" value="Reset">
-            <input type="submit" value="Login">
-            </div>
-        </form>
-
-    </div>
+  <header class="site-header simple-header">
+    <a class="brand" href="index.html" aria-label="Safari and Sand home"><span class="brand-mark">S</span><span><strong>Safari &amp; Sand</strong><small>Zanzibar, Tanzania</small></span></a>
+    <nav class="site-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="about.html">Our story</a><a href="page.html">Journeys</a><a href="contact.html">Contact</a></nav>
+  </header>
+  <main class="content-page login-page">
+    <section class="form-card login-card"><p class="eyebrow">Welcome back</p><h1>Sign in to your travel desk.</h1><form action="#" method="post"><label for="email">Email</label><input id="email" type="email" name="email" placeholder="you@example.com" required><label for="password">Password</label><input id="password" type="password" name="password" placeholder="Enter your password" required><label class="check-label"><input type="checkbox" name="remember"> Remember me</label><button type="submit">Sign in</button></form><p class="login-note">Planning your first escape? <a href="form.html">Start a booking request</a>.</p></section>
+  </main>
+  <footer class="site-footer"><p>© 2026 Safari &amp; Sand Zanzibar. Travel gently.</p></footer>
 </body>
 </html>

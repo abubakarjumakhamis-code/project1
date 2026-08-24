@@ -3,30 +3,19 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Booking Request</title>
+  <title>Plan your trip | Safari &amp; Sand</title>
   <link rel="stylesheet" href="style.css">
   <script defer src="public/js/app.js"></script>
 </head>
 <body>
-  <header class="site-header simple-header">
-    <div class="brand">
-      <img src="img/IMG-20251206-WA0001.jpg" alt="Zanzibar logo" class="logo">
-      <div>
-        <h1>Book Your Trip</h1>
-      </div>
-    </div>
-    <nav class="site-nav">
-      <a href="index.html">Home</a>
-      <a href="about.html">About</a>
-      <a href="page.html">Packages</a>
-      <a href="contact.html">Contact</a>
-      <a href="form.html">Book</a>
-    </nav>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Safari and Sand home"><span class="brand-mark">S</span><span><strong>Safari &amp; Sand</strong><small>Zanzibar, Tanzania</small></span></a>
+    <nav class="site-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="about.html">Our story</a><a href="page.html">Journeys</a><a href="contact.html">Contact</a><a class="nav-cta" href="form.html" aria-current="page">Plan my trip</a></nav>
   </header>
 
   <main class="content-page">
-    <section class="booking-section">
-      <h2>Book a Package</h2>
+    <section class="booking-section split-section">
+      <div><p class="eyebrow">Your next chapter</p><h1>Let us plan the good kind of busy.</h1>
       <form id="booking-form" class="form-card">
         <label for="name">Full name</label>
         <input type="text" id="name" name="name" required>
@@ -48,7 +37,7 @@
 
         <button type="submit">Submit Booking</button>
         <p class="form-status"></p>
-      </form>
+      </form></div><img class="page-photo" src="https://images.unsplash.com/photo-1539650116574-75c0c6d73f6e?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Traveller enjoying a scenic tropical coastline">
     </section>
   </main>
 

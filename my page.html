@@ -1,74 +1,55 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <link rel="stylesheet" href="my style.css">
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>my page</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admission form | Safari &amp; Sand</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="navigation-menu">
-    <nav>
-      <li><a href="Home page">Home</a></li>
-    <li><a href="about page">About</a></li>
-    <li><a href="service page">Service</a></li>
-    <li><a href="contact page">Contact</a></li>  
-    </nav>
-    </div>
-    <h1>Admission form</h1>
-    <div class="form">
-    <main>
-       <fieldset>
-            <legend>Personal information</legend>
-            <label>Full name:</label>
-            <input type="text"name="user_pass"placeholder="Enter your name" required><br>
-            <label>Adress:</label>
-            <input type="text"adress="user_place"placeholder="enter your permanent adress"><br>
-            <label>Date of birth:</label>
-            <input type="date"date="user_birth"placeholder="enter your birth date"><br>
-            <label>Gender</label><br>
-            <input type="Radio" class="for male">male<br>
-            <input type="radio" class="for female">Female<br>
-            <label>Email:</label>
-            <input type="email"name="user_email"placeholder="example@gmail.com">
-            <fieldset>
-                <legend>education information</legend>
-               <label>Education level</label><br>
-                <select id="education level">
-                    <option value="certificate">certificate</option>
-                    <option value="dipoma">diploma</option>
-                    <option value="degree">degree</option>
-                    <option value="masters">master</option>
-                </select>
-                <br>
-                <label>Primary education:</label>
-                <input type="text"schools="user_pimary 
-                schools"placeholder="Enter your primary schools you finish">
-            </fieldset>
-            <fieldset>
-                <legend>Next of kin information</legend>
-               <label>Full Name:</label>
-               <input type="text"name="user_pass"Placeholder="Enter full name">
-            </fieldset>
-            <fieldset>
-                <legend>Add you coment</legend>
-                <label>Email:</label>
-                <input type="email"name="user_email"placeholder="example@gmail.com"><br>
-                <textarea name="user_coment"cols="30"rows="10"placeholder="Enter your coment here"></textarea>
-            </fieldset>
-           <div class="button">
-            <input type="submit"value="submit">
-              <input type="reset"value="reset">
-              </div>
-        </fieldset>
-    </form> 
-    </main>
-    </div>
-<br>
-<div>
-<footer>
-    &copy;copyright 2026 designer website.All reserved
-</footer>    
-</div>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Safari and Sand home"><span class="brand-mark">S</span><span><strong>Safari &amp; Sand</strong><small>Zanzibar, Tanzania</small></span></a>
+    <nav class="site-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="about.html">Our story</a><a href="page.html">Journeys</a><a href="contact.html">Contact</a><a class="nav-cta" href="form.html">Plan my trip</a></nav>
+  </header>
+  <main class="content-page admission-page">
+    <div class="admission-intro"><p class="eyebrow">Start your journey</p><h1>Tell us a little about you.</h1></div>
+    <form class="form-card admission-form" action="#" method="post">
+      <fieldset>
+        <legend>Personal information</legend>
+        <label for="full-name">Full name:</label>
+        <input id="full-name" type="text" name="fullName" placeholder="Enter your name" required>
+        <label for="address">Address:</label>
+        <input id="address" type="text" name="address" placeholder="Enter your permanent address">
+        <label for="birth-date">Date of birth:</label>
+        <input id="birth-date" type="date" name="birthDate">
+        <span class="field-label">Gender</span>
+        <label><input type="radio" name="gender" value="male" required> Male</label>
+        <label><input type="radio" name="gender" value="female"> Female</label>
+        <label for="email">Email:</label>
+        <input id="email" type="email" name="email" placeholder="example@gmail.com" required>
+      </fieldset>
+      <fieldset>
+        <legend>Education information</legend>
+        <label for="education-level">Education level</label>
+        <select id="education-level" name="educationLevel">
+          <option value="certificate">Certificate</option><option value="diploma">Diploma</option><option value="degree">Degree</option><option value="masters">Master's</option>
+        </select>
+        <label for="primary-school">Primary education:</label>
+        <input id="primary-school" type="text" name="primarySchool" placeholder="Enter your primary school">
+      </fieldset>
+      <fieldset>
+        <legend>Next of kin information</legend>
+        <label for="kin-name">Full name:</label>
+        <input id="kin-name" type="text" name="kinName" placeholder="Enter full name">
+      </fieldset>
+      <fieldset>
+        <legend>Add your comment</legend>
+        <label for="comment">Message</label>
+        <textarea id="comment" name="comment" rows="6" placeholder="Enter your comment here"></textarea>
+      </fieldset>
+      <div class="button"><button type="submit">Submit</button><button type="reset">Reset</button></div>
+    </form>
+  </main>
+  <footer>&copy; 2026 Safari &amp; Sand. All rights reserved.</footer>
 </body>
 </html>
