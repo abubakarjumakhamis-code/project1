@@ -1,0 +1,13 @@
+{
+  "name": "tourism-portfolio",
+  "version": "1.0.0",
+  "description": "Tourism portfolio website with frontend, backend, and SQLite database.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.4",
+    "sqlite3": "^5.1.6"
+  }
+}

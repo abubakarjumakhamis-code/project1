@@ -1,0 +1,62 @@
+label{
+    font-family: 'Courier New', Courier, monospace;
+    color:blue
+}
+input{
+    background-color:rgba(255,0,78,0.1);
+    outline: none;
+    padding: 10px;
+    border:solid paleturquoise;
+    border-radius: 50px;
+}
+select{
+    outline: non;
+    border: none;
+    background: #173459;
+    color:rgb(255, 255, 255);
+    padding: 10px;
+    border-radius: 6px;
+}
+h1{
+    font-family: 'Courier New', Courier, monospace;
+    outline: 4px solid red;
+    text-align: center;
+    color:rgb(255, 255, 255);
+    background-color: cyan;
+    border: 3px solid;
+    border-radius: 10px;
+    text-transform:capitalize;
+}
+fieldset{
+    border-color: plum;
+    margin: 20px;
+    border-radius: 6px;
+}
+textarea{
+    outline: none;
+    border: none;
+    background-color: rgba(25,25,25,0.5);
+    padding: 10px;
+    border-radius: 10px;
+}
+.button{
+    background-color:white;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+.Welcome{
+    color: rgba(255, 255, 5,0.7);
+    font-family: Arial, Helvetica, sans-serif;
+}
+.button-login{
+    background-color: rgba(255, 255, 5,0.7);
+    padding: 10px;
+    border-radius: 10px;
+    text-decoration: none;
+    color: black;
+}
+h1{
+    Color:blue;
+}
